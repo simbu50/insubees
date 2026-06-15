@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Insubees brand mapped to shadcn HSL tokens.
+       Primary #14284B (navy), Secondary #14829B (teal),
+       Accent #2DBBCB (bright teal), BG #F4F8F8 */
+    --background: 180 24% 97%;          /* #F4F8F8 */
+    --foreground: 220 45% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 45% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 45% 15%;
+
+    --primary: 218 58% 19%;             /* #14284B navy */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 191 77% 34%;           /* #14829B teal */
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 186 64% 49%;              /* #2DBBCB bright teal */
+    --accent-foreground: 218 58% 15%;
+
+    --muted: 195 20% 94%;
+    --muted-foreground: 215 16% 42%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 200 22% 88%;
+    --input: 200 22% 88%;
+    --ring: 191 77% 34%;
+
+    --radius: 0.65rem;
+  }
+
+  .dark {
+    --background: 218 45% 10%;
+    --foreground: 180 24% 96%;
+    --card: 218 42% 13%;
+    --card-foreground: 180 24% 96%;
+    --popover: 218 42% 13%;
+    --popover-foreground: 180 24% 96%;
+    --primary: 191 77% 45%;             /* teal leads in dark for contrast */
+    --primary-foreground: 218 45% 10%;
+    --secondary: 191 60% 40%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 186 64% 52%;
+    --accent-foreground: 218 45% 10%;
+    --muted: 217 33% 18%;
+    --muted-foreground: 215 20% 65%;
+    --destructive: 0 63% 45%;
+    --destructive-foreground: 180 24% 96%;
+    --border: 217 33% 20%;
+    --input: 217 33% 20%;
+    --ring: 186 64% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
